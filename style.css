@@ -1,0 +1,59 @@
+ #box1{
+    height:100px;
+    width: 100px;
+    margin: 1px;
+    border: 1px solid green;
+    background-color: red;
+    border-radius: 5%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+#box1:hover
+    #box2{
+    height:100px;
+    width: 100px;
+    margin: 1px;
+    border: 1px solid green;
+    background-color: yellowgreen;
+    border-radius: 5%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+ #box3{
+    height:100px;
+    width: 100px;
+    margin: 1px;
+    border: 1px solid green;
+    background-color: green;
+    border-radius: 5%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 50%;
+#box4:hover{
+    background-color: darkgreen;
+
+}
+
+.road{
+    margin-top: 50px;
+    width: 100%;
+    height: 200px;
+    position: absolute;
+    background-color: black;
+
+}
+
+
+.car{
+    position: absolute;
+    bottom: 10px;
+    animation: moveCar 2s linear infinity;
+}
+
+@keyframes moveCar{
+    0%{
+        right: -100%;
+    }
+    100%{
+        right: 100%;
+    }
+}

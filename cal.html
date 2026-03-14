@@ -1,0 +1,25 @@
+<html>
+    <body>
+        <h1> Love Calculator</h1>
+
+        <input type="text" id="name1" placeholder="Your name"><br>
+         <input type="text" id="name2" placeholder="Partner name"><br>
+         <button onclick="calculatelove()"> Calculate Love</button>
+
+         <div id="result"></div>
+        <script>
+            function CalculateLove(){
+                var name1 = document.getElementById("name1").value;
+                var name2 = document.getElementById("name2").value;
+            if(name1=="") || name2=="){
+           alter("please enter both names");
+           return;
+            }
+             
+
+            var lovescore = Math.floor(Math.random()*100)+1;
+
+document.getElementById("result").innerHTML=name1+"💖+name2+"="+lovescore+"%Love";
+
+        </script>        </body>
+</html>
